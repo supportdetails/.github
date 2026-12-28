@@ -1,13 +1,13 @@
 # My Support Details
 
-Official GitHub organization of **[MySupportDetails.com](https://www.mysupportdetails.com/)**, the free page that shows your support details (browser, operating system, IP address, screen) ready to copy or send to whoever is helping you. Online since 2022.
+[MySupportDetails.com](https://www.mysupportdetails.com/) shows your browser, operating system, IP address and screen in one page, to send to whoever is helping you. Free, online since 2022.
 
-> **This is a tool, not a support service.** My Support Details shows the details of your device, so you can send them to whoever is helping you. We do not repair devices or answer support requests: if you have a problem, contact the company behind the product or service you use.
+| You are | Go to |
+|---|---|
+| Someone who was asked for their device details | **[Open the page](https://www.mysupportdetails.com/)** |
+| A company or a support team | **[Button, links and ready-made texts](https://github.com/supportdetails/send-device-details)** |
+| Curious about the site, or you found an error in it | **[Documentation, history and error reports](https://github.com/supportdetails/mysupportdetails)** |
 
-- [See your support details](https://www.mysupportdetails.com/)
-- [Documentation and history](https://github.com/supportdetails/mysupportdetails)
-- [What are support details?](https://github.com/supportdetails/mysupportdetails/blob/main/WHAT-ARE-SUPPORT-DETAILS.md)
-- [For companies: button, links and ready-made texts](https://github.com/supportdetails/send-device-details)
-- [Guide for support teams](https://www.mysupportdetails.com/web/for-support-teams/)
+> **This is a tool, not a support service.** We do not repair devices or answer support requests: if you have a problem, contact the company behind the product or service you use.
 
 My Support Details is a separate service from supportdetails.com and supportinfo.io, and is not affiliated with either of them.
